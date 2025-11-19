@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Santuario ÁGATOS — Donar & Apadrinar</title>
+  <meta name="description" content="Santuario Vida Digna para Gatos Maltratados ÁGATOS, en las montañas de La Calera, Bogotá. Apoya el cuidado permanente de gatos rescatados de maltrato y abandono." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --brand:#1A3D5C;
+      --accent:#F7C948;
+      --ink:#0f172a;
+    }
+    html,body{
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+      color: var(--ink);
+    }
+    .card{border-radius: 1rem; box-shadow: 0 10px 25px rgba(2,6,23,.08);}
+    .btn{display:inline-flex; align-items:center; gap:.5rem; padding:.75rem 1.1rem; border-radius:.8rem; font-weight:600}
+    .btn-primary{background:var(--brand); color:white}
+    .btn-primary:hover{filter: brightness(1.05)}
+    .btn-ghost{background:white; border:1px solid #e5e7eb}
+    .pill{border-radius:999px; padding:.25rem .75rem; font-size:.8rem; border:1px solid #e5e7eb; background:white}
+    .tier{border:1.5px solid #e5e7eb; border-radius:.9rem; padding:.55rem .8rem; cursor:pointer}
+    .tier.active{border-color: var(--brand); background:#eef2ff}
+    .grid-gallery img{object-fit:cover}
+    .qr-box{background:#0b1220; border-radius:1rem;}
+    .modal-open{overflow:hidden}
+  </style>
+</head>
+<body class="bg-slate-50" id="top">
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-6 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-xl bg-[var(--brand)] flex items-center justify-center text-white text-xl">🐱</div>
+        <div class="leading-tight">
+          <p class="font-extrabold text-slate-900">Santuario ÁGATOS</p>
+          <p class="text-xs text-slate-500">Vida digna para gatos maltratados</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+        <a href="#quienes" class="hover:text-slate-900">Quiénes somos</a>
+        <a href="#galeria" class="hover:text-slate-900">Galería</a>
+        <a href="#donar" class="hover:text-slate-900">Donar</a>
+        <a href="#apadrinar" class="hover:text-slate-900">Apadrinar</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#donar" class="btn btn-ghost">Donar</a>
+        <a href="#apadrinar" class="btn btn-primary">Apadrinar</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative">
+    <!-- ⭐ AQUÍ RECOMIENDO UNA FOTO HORIZONTAL DEL BOSQUE / SANTUARIO (16:9) -->
+    <div class="absolute inset-0 bg-[url('img/everyone.jpeg')] bg-cover bg-center opacity-[.25]"></div>
+    <div class="mx-auto max-w-7xl px-6 py-16 relative">
+      <div class="max-w-3xl">
+        <div class="pill inline-block">Santuario de por vida · Más de 3.100 msnm</div>
+        <h1 class="mt-4 text-4xl md:text-5xl font-extrabold text-slate-900">
+          Un santuario en las montañas para gatos que lo han perdido todo
+        </h1>
+        <p class="mt-3 text-lg text-slate-700">
+          El Santuario Vida Digna para Gatos Maltratados ÁGATOS, en La Calera (Bogotá, Colombia), brinda hogar permanente
+          y atención especializada a gatos que han sufrido crueldad, abandono y violencia.
+        </p>
+        <div class="mt-6 flex gap-3">
+          <a href="#donar" class="btn btn-primary">Quiero apoyar</a>
+          <a href="#quienes" class="btn btn-ghost">Conocer la historia</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIÉNES SOMOS -->
+  <section id="quienes" class="mx-auto max-w-7xl px-6 py-14">
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900">Quiénes somos</h2>
+        <h3 class="mt-2 font-semibold text-[var(--brand)]">Santuario Vida Digna para Gatos Maltratados ÁGATOS</h3>
+        <p class="mt-4 text-slate-700 leading-relaxed">
+          El Santuario ÁGATOS está ubicado en las montañas de La Calera, Bogotá D.C., Colombia. Es un lugar en donde
+          acogemos de manera permanente gatos que han sufrido las consecuencias del lado oscuro de los humanos:
+          crueldad, inclemencia de la calle, abandono…
+        </p>
+        <p class="mt-3 text-slate-700 leading-relaxed">
+          Estos mininos se quedan aquí hasta el fin de sus vidas, ya que difícilmente se podrían dar en adopción dada
+          la condición en que llegan: mutilados, torturados, abusados sexualmente, agresivos, coléricos y con otros
+          serios problemas de comportamiento. Nuestro propósito es brindarles atención especializada y una morada fija
+          hasta el final de sus días… ¡y en libertad!
+        </p>
+        <p class="mt-3 text-slate-700 leading-relaxed">
+          Afortunadamente los mininos cuentan con un bosque sólo para ellos, lo que les permite volver a comportarse
+          como “gatos de verdad” al mismo tiempo que disfrutan las ventajas de un hogar: habitaciones particulares y
+          camitas calienticas. En esta zona el frío es intenso, pues estamos ubicados a más de 3.100 metros sobre el
+          nivel del mar.
+        </p>
+        <p class="mt-3 text-slate-700 leading-relaxed">
+          No tenemos redes sociales activas porque no podemos recibir más solicitudes de ingreso al Santuario. Hacemos
+          lo que podemos con nuestros recursos y, como los gatos se quedan hasta su muerte, casi nunca hay cupo. Muchos
+          de ellos son ya “abuelitos”: mininos de 18, 20 o 22 años que encontraron aquí su refugio definitivo.
+        </p>
+      </div>
+
+      <!-- ⭐ GALERÍA MINI (FOTOS DEL LUGAR Y GATOS) -->
+        <div id="galeria" class="grid grid-cols-2 gap-3 grid-gallery">
+
+        <img class="rounded-xl h-80 w-full object-cover"
+            alt="Bosque del santuario"
+            src="img/gatopasto.jpeg"/>
+
+        <img class="rounded-xl h-80 w-full object-cover"
+            alt="Habitaciones de los gatos"
+            src="img/hogar.jpeg"/>
+
+        <img class="rounded-xl h-80 w-full object-cover"
+            alt="Gato en libertad en el bosque"
+            src="img/tranquilos.jpeg"/>
+
+        <img class="rounded-xl h-80 w-full object-cover"
+            alt="Gato abuelito descansando"
+            src="img/sol.jpeg"/>
+
+        </div>
+
+    </div>
+  </section>
+
+  <!-- GALERÍA AMPLIADA (SECCIÓN DE FOTOS) -->
+  <section class="bg-white border-y border-slate-200">
+    <div class="mx-auto max-w-7xl px-6 py-10">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-4">Galería del Santuario</h2>
+      <p class="text-slate-700 mb-6">
+        Algunas escenas de la vida diaria en ÁGATOS: el bosque, las habitaciones, las camitas calienticas y nuestros mininos
+        disfrutando de una vida digna.
+      </p>
+
+      <!-- ⭐ AQUÍ PUEDES SEGUIR AGREGANDO FOTOS CAMBIANDO SOLO EL SRC -->
+      <div class="grid sm:grid-cols-3 gap-4">
+        <figure class="card overflow-hidden bg-slate-50">
+          <img src="img/gatopasto.jpeg" alt="Gatos en el bosque" class="rounded-xl h-80 w-full object-cover">
+          <figcaption class="p-3 text-sm text-slate-700">Bosque exclusivo para los gatos del santuario.</figcaption>
+        </figure>
+        <figure class="card overflow-hidden bg-slate-50">
+          <img src="img/hogar.jpeg" alt="Camitas y habitaciones" class="rounded-xl h-80 w-full object-cover">
+          <figcaption class="p-3 text-sm text-slate-700">Habitaciones y camitas calienticas para el frío de la montaña.</figcaption>
+        </figure>
+        <figure class="card overflow-hidden bg-slate-50">
+          <img src="img/sol.jpeg" alt="Gato mayor" class="rounded-xl h-80 w-full object-cover">
+          <figcaption class="p-3 text-sm text-slate-700">Nuestros abuelitos felinos, algunos de más de 10 años.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DONAR -->
+  <section id="donar" class="mx-auto max-w-7xl px-6 py-14">
+    <div class="max-w-3xl">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900">Dona de forma segura</h2>
+      <p class="mt-3 text-slate-700">
+        Tu aporte sostiene un santuario de por vida: alimento, tratamientos, calefacción, esterilizaciones y mantenimiento
+        del bosque. Elige un monto o ingrésalo manualmente.
+      </p>
+    </div>
+
+    <div class="mt-8 grid lg:grid-cols-2 gap-10 items-start">
+      <div class="card bg-white p-6">
+        <p class="font-semibold mb-2">Selecciona un monto (COP)</p>
+        <div class="flex flex-wrap gap-2">
+          <button class="tier" data-amount="20000">$20.000</button>
+          <button class="tier" data-amount="50000">$50.000</button>
+          <button class="tier" data-amount="100000">$100.000</button>
+          <button class="tier" data-amount="200000">$200.000</button>
+        </div>
+        <label class="block mt-4 text-sm text-slate-600">Otro monto</label>
+        <input id="input-amount" type="number" min="1000" step="1000" placeholder="Ej: 75000"
+               class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[var(--brand)]" />
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <button id="btn-nequi" class="btn btn-primary w-full justify-center">Nequi</button>
+          <button id="btn-wompi" class="btn btn-ghost w-full justify-center">Bancolombia / PSE</button>
+          <button id="btn-paypal" class="btn btn-ghost w-full justify-center">PayPal</button>
+        </div>
+       
+      </div>
+
+      <div class="card p-6 bg-white">
+        <p class="font-semibold">Registrar tu donación (opcional)</p>
+        <p class="text-sm text-slate-600">
+          Escanea el código QR o usa el botón para abrir el formulario y dejar tus datos de contacto.
+        </p>
+        <div class="mt-4 grid md:grid-cols-[240px_1fr] gap-6 items-center">
+          <div class="qr-box p-4 flex items-center justify-center">
+            <img id="qr-form" alt="QR formulario de donación" class="rounded-md"
+                 src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Fexample.org%2Fdonaciones"/>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-900">Formulario de donación</h3>
+            <p class="text-sm text-slate-600">Ideal si deseas recibo, actualización de los gatos o contacto posterior.</p>
+            <a id="btn-form" href="https://example.org/donaciones" target="_blank" rel="noopener" class="mt-3 btn btn-primary">
+              Abrir formulario
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APADRINAR (puedes adaptar nombres a gatos reales de ÁGATOS) -->
+  <section id="apadrinar" class="bg-white border-t border-slate-200">
+    <div class="mx-auto max-w-7xl px-6 py-14">
+      <div class="max-w-3xl">
+        <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900">Apadrina un felino del Santuario</h2>
+        <p class="mt-3 text-slate-700">
+          El apadrinamiento es una forma de acompañar de cerca la vida de un gato del santuario. Tu aporte mensual ayuda a cubrir
+          alimento, arena, medicación y calefacción.
+        </p>
+      </div>
+      <div id="cats-grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER simplificado (sin redes) -->
+  <footer class="bg-slate-900 text-slate-200">
+    <div class="mx-auto max-w-7xl px-6 py-10 grid md:grid-cols-3 gap-8">
+      <div>
+        <p class="font-extrabold">Santuario ÁGATOS</p>
+        <p class="mt-2 text-sm text-slate-400">Santuario Vida Digna para Gatos Maltratados.</p>
+      </div>
+      <div>
+        <p class="font-semibold">Ubicación</p>
+        <p class="text-sm text-slate-400 mt-1">Montañas de La Calera, Bogotá D.C., Colombia.</p>
+      </div>
+      <div>
+        <p class="font-semibold">Contacto</p>
+        <p class="text-sm text-slate-400 mt-1">Correo: Santuarioagaton@fundacion.com</p>
+        <p class="text-xs text-slate-500 mt-2">No manejamos redes sociales activas. Este canal es solo para donaciones y apoyo al santuario.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL APADRINAR + SCRIPT (igual que antes, solo cambiamos nombres) -->
+  <div id="modal" class="fixed inset-0 hidden items-center justify-center bg-black/50 p-4">
+    <div class="max-w-lg w-full bg-white rounded-2xl p-6 relative">
+      <button id="modal-close" aria-label="Cerrar"
+              class="absolute right-3 top-3 text-slate-500 hover:text-slate-700">✕</button>
+      <div class="flex gap-4">
+        <img id="modal-photo" alt="Gato" class="h-24 w-24 rounded-xl object-cover"/>
+        <div>
+          <h3 id="modal-name" class="text-xl font-extrabold text-slate-900"></h3>
+          <p id="modal-desc" class="text-sm text-slate-600"></p>
+        </div>
+      </div>
+      <div class="mt-5">
+        <p class="font-semibold mb-2">Elige tu aporte mensual</p>
+        <div class="flex flex-wrap gap-2" id="modal-tiers"></div>
+      </div>
+      <div class="mt-6 flex gap-3">
+        <a id="modal-btn-form" target="_blank" rel="noopener" class="btn btn-primary">Apadrinar ahora</a>
+        <button id="modal-btn-cancel" class="btn btn-ghost">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ============== CONFIGURACIÓN BÁSICA (ACTUALIZA ESTO) =================
+    const CONFIG = {
+      FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSfdHX5U4fhAss6YVxyiFWHDIPhj-di3ZsxsNDag1_p4_OYaDA/viewform?usp=dialog",
+      APADRINAR_URL: "https://example.org/apadrinar",
+      PAY:{
+        NEQUI_DEEPLINK: "https://nequi.com/tu-link",
+        WOMPI_LINK: "https://checkout.wompi.co/l/XXXX",
+        PAYPAL: "https://paypal.me/tucuenta"
+      },
+      CATS:[
+        // Cambia estos por gatos reales del Santuario ÁGATOS y pon tus propias fotos
+        {name:"Abuelita Misha", age:"20 años", photo:"img/malgeniado.jpeg",
+         story:"Llegó después de años de abandono. Hoy disfruta una vejez tranquila y acompañada.",
+         monthly:60000},
+        {name:"Pancho", age:"12 años", photo:"img/gatopasto.jpeg",
+         story:"Sobreviviente de maltrato severo. Le cuesta confiar, pero ama observar el bosque.",
+         monthly:50000},
+        {name:"Luna", age:"8 años", photo:"img/tranquilos.jpeg",
+         story:"Rescatada de la calle, ahora duerme en camitas calienticas lejos del frío.",
+         monthly:50000}
+      ]
+    };
+    // =====================================================================
+
+    // QR Formulario
+    const formUrl = CONFIG.FORM_URL;
+    document.getElementById("btn-form").href = formUrl;
+    document.getElementById("qr-form").src =
+      "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=" + encodeURIComponent(formUrl);
+
+    // Donación: monto
+    const amountInput = document.getElementById("input-amount");
+    document.querySelectorAll(".tier").forEach(btn=>{
+      btn.addEventListener("click",()=>{
+        document.querySelectorAll(".tier").forEach(b=>b.classList.remove("active"));
+        btn.classList.add("active");
+        amountInput.value = btn.dataset.amount;
+      });
+    });
+    function amountOrDefault(){
+      const v = parseInt(amountInput.value,10);
+      return isNaN(v) || v <= 0 ? 20000 : v;
+    }
+    function openPayment(url){
+      window.open(url, "_blank", "noopener");
+    }
+    document.getElementById("btn-nequi").addEventListener("click",()=>{
+      const a = amountOrDefault();
+      openPayment(CONFIG.PAY.NEQUI_DEEPLINK + "?amount=" + a);
+    });
+    document.getElementById("btn-wompi").addEventListener("click",()=>{
+      const a = amountOrDefault();
+      openPayment(CONFIG.PAY.WOMPI_LINK + "?amount=" + a);
+    });
+    document.getElementById("btn-paypal").addEventListener("click",()=>{
+      const a = (amountOrDefault()/4000).toFixed(2);
+      openPayment(CONFIG.PAY.PAYPAL + "/" + a);
+    });
+
+    // Render gatos apadrinar
+    const grid = document.getElementById("cats-grid");
+    CONFIG.CATS.forEach(cat=>{
+      const el = document.createElement("article");
+      el.className = "card overflow-hidden bg-white";
+      el.innerHTML = `
+        <img src="${cat.photo}" alt="${cat.name}" class="h-72 w-full object-cover rounded-t-xl"/>
+        <div class="p-4">
+          <h3 class="text-lg font-extrabold">${cat.name}</h3>
+          <p class="text-sm text-slate-600">${cat.age} · cuota sugerida $${cat.monthly.toLocaleString("es-CO")}</p>
+          <p class="text-sm text-slate-700 mt-2 line-clamp-3">${cat.story}</p>
+          <div class="mt-3 flex gap-2">
+            <button class="btn btn-primary" data-cat='${JSON.stringify(cat)}'>Apadrinar</button>
+            <a class="btn btn-ghost" href="#donar">Donar</a>
+          </div>
+        </div>`;
+      grid.appendChild(el);
+    });
+
+    // Modal
+    const modal = document.getElementById("modal");
+    const modalClose = document.getElementById("modal-close");
+    const modalCancel = document.getElementById("modal-btn-cancel");
+    const modalPhoto = document.getElementById("modal-photo");
+    const modalName = document.getElementById("modal-name");
+    const modalDesc = document.getElementById("modal-desc");
+    const modalTiers = document.getElementById("modal-tiers");
+    const modalBtn = document.getElementById("modal-btn-form");
+
+    function openModal(cat){
+      document.body.classList.add("modal-open");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      modalPhoto.src = cat.photo;
+      modalName.textContent = cat.name;
+      modalDesc.textContent = cat.story;
+      modalTiers.innerHTML = "";
+      [cat.monthly, cat.monthly+20000, cat.monthly+40000].forEach(val=>{
+        const b = document.createElement("button");
+        b.className = "tier";
+        b.textContent = "$" + val.toLocaleString("es-CO");
+        b.dataset.amount = val;
+        b.addEventListener("click",()=>{
+          modalTiers.querySelectorAll(".tier").forEach(x=>x.classList.remove("active"));
+          b.classList.add("active");
+          modalBtn.href = CONFIG.APADRINAR_URL +
+            "?cat=" + encodeURIComponent(cat.name) + "&tier=" + val;
+        });
+        modalTiers.appendChild(b);
+      });
+      modalBtn.href = CONFIG.APADRINAR_URL +
+        "?cat=" + encodeURIComponent(cat.name) + "&tier=" + cat.monthly;
+    }
+    function closeModal(){
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.classList.remove("modal-open");
+    }
+    document.getElementById("cats-grid").addEventListener("click",(e)=>{
+      const btn = e.target.closest("button[data-cat]");
+      if(!btn) return;
+      const cat = JSON.parse(btn.dataset.cat);
+      openModal(cat);
+    });
+    modalClose.addEventListener("click", closeModal);
+    modalCancel.addEventListener("click", closeModal);
+    modal.addEventListener("click", e=>{ if(e.target === modal) closeModal(); });
+  </script>
+</body>
+</html>
